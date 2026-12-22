@@ -210,30 +210,13 @@
     <!-- Projects -->
     <section id="projects" class="section section-alt">
       <div class="container">
-        <div class="section-head reveal" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;">
-          <div>
-            <span class="section-tag">Portfolio Work</span>
-            <h2>Projects</h2>
-          </div>
-          <button type="button" class="btn btn-sm btn-primary" id="openAddProjectBtn">+ Add Project</button>
+        <div class="section-head reveal">
+          <span class="section-tag">Portfolio Work</span>
+          <h2>Projects</h2>
         </div>
         <div class="skills-grid" id="projectsGrid"></div>
       </div>
     </section>
-
-    <!-- Add Project Modal -->
-    <div class="ai-drawer glass" id="projectModal" hidden style="top:50%;left:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);width:min(420px,92vw);">
-      <div class="ai-head">
-        <strong>Add New Project</strong>
-        <button class="ai-close" id="closeProjectModal" aria-label="Close">✕</button>
-      </div>
-      <form class="contact-form" id="addProjectForm">
-        <label>Project Title <input type="text" id="projTitle" placeholder="e.g. AI Data Validator" required /></label>
-        <label>Category / Tech <input type="text" id="projTech" placeholder="e.g. Java • AI/ML" required /></label>
-        <label>Description <textarea id="projDesc" rows="3" placeholder="Brief summary of the project..." required></textarea></label>
-        <button type="submit" class="btn btn-primary">Save Project</button>
-      </form>
-    </div>
 
     <!-- Contact -->
     <section id="contact" class="section">
