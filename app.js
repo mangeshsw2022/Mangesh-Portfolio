@@ -251,28 +251,6 @@ function renderProjects() {
     .join("");
 }
 
-const openAddProjectBtn = document.getElementById("openAddProjectBtn");
-const projectModal = document.getElementById("projectModal");
-const closeProjectModal = document.getElementById("closeProjectModal");
-const addProjectForm = document.getElementById("addProjectForm");
-
-if (openAddProjectBtn && projectModal && closeProjectModal && addProjectForm) {
-  openAddProjectBtn.addEventListener("click", () => (projectModal.hidden = false));
-  closeProjectModal.addEventListener("click", () => (projectModal.hidden = true));
-  addProjectForm.addEventListener("submit", (e) => {
-    e.preventDefault();
-    projectsList.unshift({
-      title: document.getElementById("projTitle").value.trim(),
-      tech: document.getElementById("projTech").value.trim(),
-      desc: document.getElementById("projDesc").value.trim()
-    });
-    localStorage.setItem(PROJECTS_KEY, JSON.stringify(projectsList));
-    addProjectForm.reset();
-    projectModal.hidden = true;
-    renderProjects();
-  });
-}
-
 renderProjects();
 
 // 10. 3D Parallax Tilt on Hero Image Card
