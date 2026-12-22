@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cyan">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mangesh Waghmare — 2027 AI Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="neuralCanvas" aria-hidden="true"></canvas>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Mangesh Waghmare">
+        <span class="brand-mark">MW</span>
+        <span class="brand-name">MANGESH <span class="dot">WAGHMARE</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <div class="theme-pills" title="Switch 2027 AI Color Palette">
+          <button class="theme-dot active" data-set-theme="cyan" aria-label="Quantum Cyan Theme"></button>
+          <button class="theme-dot" data-set-theme="violet" aria-label="Neural Violet Theme"></button>
+          <button class="theme-dot" data-set-theme="emerald" aria-label="Solar Emerald Theme"></button>
+        </div>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="badge"><span class="pulse-dot"></span> AI-Ready Engineer • Pune, India</span>
+          <h1>Hi, I'm <span class="gradient-text">Mangesh Waghmare</span></h1>
+          <div class="typing-line"><span id="typingText"></span><span class="cursor"></span></div>
+          <p class="lead">
+            Detail-oriented Computer Engineering graduate with a strong foundation in Java,
+            computer fundamentals, and analytical problem-solving. Passionate about AI,
+            data annotation, AI/ML technologies, and building intelligent, user-friendly software.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects →</a>
+            <a href="#contact" class="btn btn-outline">Connect With Me</a>
+          </div>
+          <div class="quick-meta">
+            <span>📍 Pune, Maharashtra, India</span>
+            <span>📞 +91 9579242218</span>
+            <span>✉️ mangeshsw002@gmail.com</span>
+          </div>
+        </div>
+        <div class="hero-visual glass reveal" id="heroTilt">
+          <div class="holo-ring" aria-hidden="true"></div>
+          <img
+            src="assets/mangesh-hero.jpg"
+            alt="Mangesh Waghmare — AI Engineer"
+            class="hero-photo"
+            id="heroImage"
+          />
+          <div class="card-stats">
+            <div>
+              <strong>2024</strong>
+              <span>B.E. Graduate</span>
+            </div>
+            <div>
+              <strong>Python &amp; AI</strong>
+              <span>Core Focus</span>
+            </div>
+            <div>
+              <strong>Analytics</strong>
+              <span>Power BI • Pandas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Strengths -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Profile</span>
+          <h2>Professional Summary &amp; Key Strengths</h2>
+        </div>
+        <div class="two-col">
+          <div class="panel glass reveal">
+            <h3>Professional Summary</h3>
+            <p>
+              Computer Engineering graduate with a strong technical foundation and analytical
+              problem-solving skills. Interested in AI, data annotation, and AI/ML
+              technologies. Possess knowledge of Java and computer fundamentals, with an ability
+              to learn new tools and follow structured guidelines. Detail-oriented, responsible,
+              and eager to contribute to data validation and AI model improvement.
+            </p>
+          </div>
+          <div class="panel glass reveal">
+            <h3>Key Strengths</h3>
+            <ul class="check-list">
+              <li>Strong attention to detail and accuracy</li>
+              <li>Good analytical and logical thinking</li>
+              <li>Ability to understand and follow instructions</li>
+              <li>Willingness to learn and adapt to new processes</li>
+              <li>Responsible and committed to completing tasks</li>
+              <li>Interested in Artificial Intelligence and Emerging Technology</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Capabilities</span>
+          <h2>Technical Skills</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card glass reveal">
+            <div class="skill-icon">🐍</div>
+            <h3>Python Basics</h3>
+            <p>Variables, functions, lists, dictionaries, OOP and libraries.</p>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon">🤖</div>
+            <h3>AI &amp; Machine Learning</h3>
+            <p>AI fundamentals, prompt engineering, API integration and basic ML.</p>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon">📊</div>
+            <h3>Data Analytics</h3>
+            <p>Excel, Power BI, Python Pandas and data visualization.</p>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon">🌐</div>
+            <h3>Frontend Basics</h3>
+            <p>HTML, CSS, JavaScript and React fundamentals.</p>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon">☕</div>
+            <h3>Programming Language: Java</h3>
+            <p>Core Java concepts, object-oriented programming, and structured problem solving.</p>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon">💻</div>
+            <h3>Computer Fundamentals</h3>
+            <p>Solid grounding in data structures, operating systems, and software workflows.</p>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon">🧩</div>
+            <h3>Analytical &amp; Problem-Solving</h3>
+            <p>Logical breakdown of requirements and systematic debugging approach.</p>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon">🎯</div>
+            <h3>Data Accuracy &amp; Attention to Detail</h3>
+            <p>Careful validation, adherence to guidelines, and high-precision data handling.</p>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon">🚀</div>
+            <h3>Willingness to Learn New Technologies</h3>
+            <p>Quickly adapts to new tools, frameworks, and structured engineering processes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Academic Background</span>
+          <h2>Education</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item glass reveal">
+            <div class="timeline-year">2020 – 2024</div>
+            <div class="timeline-body">
+              <h3>Bachelor of Engineering — Computer Engineering</h3>
+              <p class="institution">Genba Sopanrao Moze College of Engineering, Balewadi, Pune</p>
+              <p class="board">Savitribai Phule Pune University</p>
+            </div>
+          </div>
+          <div class="timeline-item glass reveal">
+            <div class="timeline-year">2019 – 2020</div>
+            <div class="timeline-body">
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <p class="institution">MES Abasaheb Garware College, Pune</p>
+              <p class="board">Maharashtra State Board</p>
+            </div>
+          </div>
+          <div class="timeline-item glass reveal">
+            <div class="timeline-year">2017 – 2018</div>
+            <div class="timeline-body">
+              <h3>Secondary School Certificate (SSC)</h3>
+              <p class="institution">MT Balwadkar School and College, Balewadi, Pune</p>
+              <p class="board">Maharashtra State Board</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;">
+          <div>
+            <span class="section-tag">Portfolio Work</span>
+            <h2>Projects</h2>
+          </div>
+          <button type="button" class="btn btn-sm btn-primary" id="openAddProjectBtn">+ Add Project</button>
+        </div>
+        <div class="skills-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Add Project Modal -->
+    <div class="ai-drawer glass" id="projectModal" hidden style="top:50%;left:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);width:min(420px,92vw);">
+      <div class="ai-head">
+        <strong>Add New Project</strong>
+        <button class="ai-close" id="closeProjectModal" aria-label="Close">✕</button>
+      </div>
+      <form class="contact-form" id="addProjectForm">
+        <label>Project Title <input type="text" id="projTitle" placeholder="e.g. AI Data Validator" required /></label>
+        <label>Category / Tech <input type="text" id="projTech" placeholder="e.g. Java • AI/ML" required /></label>
+        <label>Description <textarea id="projDesc" rows="3" placeholder="Brief summary of the project..." required></textarea></label>
+        <button type="submit" class="btn btn-primary">Save Project</button>
+      </form>
+    </div>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Connect</span>
+          <h2>Get in Touch</h2>
+        </div>
+        <div class="two-col">
+          <div class="panel glass reveal">
+            <h3>Contact Information</h3>
+            <p class="muted">Feel free to reach out for entry-level opportunities, AI apprenticeships, or software collaborations.</p>
+            <div class="contact-items">
+              <div class="contact-row">
+                <span>📍 Location</span>
+                <strong>Pune, Maharashtra, India</strong>
+              </div>
+              <div class="contact-row">
+                <span>📞 Phone</span>
+                <div>
+                  <strong>+91 9579242218</strong>
+                  <button class="copy-btn" data-copy="+91 9579242218">Copy</button>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span>✉️ Email</span>
+                <div>
+                  <strong>mangeshsw002@gmail.com</strong>
+                  <button class="copy-btn" data-copy="mangeshsw002@gmail.com">Copy</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <form class="panel glass contact-form reveal" id="contactForm">
+            <h3>Send a Quick Message</h3>
+            <label>
+              Your Name
+              <input type="text" id="senderName" placeholder="Enter your name" required />
+            </label>
+            <label>
+              Your Email
+              <input type="email" id="senderEmail" placeholder="Enter your email" required />
+            </label>
+            <label>
+              Message
+              <textarea id="senderMessage" rows="3" placeholder="Write your message..." required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive AI Portfolio Assistant -->
+  <button class="ai-fab" id="aiToggle" aria-label="Open AI Portfolio Assistant">✦ Ask AI</button>
+  <div class="ai-drawer glass" id="aiDrawer" hidden>
+    <div class="ai-head">
+      <strong>✦ Mangesh.AI Assistant</strong>
+      <button class="ai-close" id="aiClose" aria-label="Close">✕</button>
+    </div>
+    <div class="ai-messages" id="aiMessages">
+      <div class="ai-msg bot">Hi! Ask me about Mangesh's skills, education, or projects.</div>
+    </div>
+    <div class="ai-chips">
+      <button class="ai-chip" data-q="skills">Skills</button>
+      <button class="ai-chip" data-q="education">Education</button>
+      <button class="ai-chip" data-q="project">Projects</button>
+      <button class="ai-chip" data-q="contact">Contact</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Mangesh Waghmare • 2027 AI Edition.</p>
+      <a href="#top">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
