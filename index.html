@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mangesh Waghmare — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -18,7 +21,7 @@
         <span class="brand-name">MANGESH <span class="accent">WAGHMARE</span></span>
       </div>
       <div class="top-contact">
-        <span>📍 Pune, India</span>
+        <span class="loc-pill">📍 Pune, India</span>
         <button class="pill-btn copy-btn" data-copy="+91 9579242218" title="Copy phone">📞 +91 9579242218</button>
         <button class="pill-btn copy-btn" data-copy="mangeshsw002@gmail.com" title="Copy email">✉️ mangeshsw002@gmail.com</button>
         <div class="theme-pills" title="Switch Theme">
@@ -31,16 +34,17 @@
 
     <!-- Single-Screen Bento Grid -->
     <main class="bento-grid">
-      <!-- Left: Profile & Education -->
+      <!-- Left: Profile, Education & Strengths -->
       <section class="card glass profile-card">
+        <div class="status-badge"><span class="pulse-dot"></span> Open to AI &amp; Software Roles</div>
         <div class="photo-wrap">
-          <img src="assets/mangesh-profile.jpg" alt="Mangesh Waghmare" class="profile-photo" />
+          <img src="assets/mangesh-profile.png" alt="Mangesh Waghmare" class="profile-photo" />
         </div>
         <h1>Mangesh <span class="gradient-text">Waghmare</span></h1>
         <div class="typing-line"><span id="typingText"></span><span class="cursor"></span></div>
         <p class="summary">
           Detail-oriented Computer Engineering graduate passionate about Python, AI/ML,
-          Data Analytics, and Frontend development.
+          Deep Learning, Data Analytics, and Frontend development.
         </p>
 
         <div class="edu-box">
@@ -54,9 +58,19 @@
             <span>Maharashtra State Board, Pune</span>
           </div>
         </div>
+
+        <div class="edu-box">
+          <h2>Strengths</h2>
+          <div class="strength-pills">
+            <span class="s-pill">Analytical thinking</span>
+            <span class="s-pill">Attention to detail</span>
+            <span class="s-pill">Willingness to learn</span>
+            <span class="s-pill">Responsibility</span>
+          </div>
+        </div>
       </section>
 
-      <!-- Right: Skills & Projects -->
+      <!-- Right: Skills, Projects, Publication & Achievements -->
       <div class="right-col">
         <!-- Skills -->
         <section class="card glass">
@@ -65,25 +79,25 @@
             <h2>Technical Skills</h2>
           </div>
           <div class="skills-row">
-            <div class="mini-card">
-              <h3>🐍 Python Basics</h3>
-              <p>Variables, functions, lists, dictionaries, OOP and libraries.</p>
-            </div>
-            <div class="mini-card">
-              <h3>🤖 AI &amp; Machine Learning</h3>
-              <p>AI fundamentals, prompt engineering, API integration and basic ML.</p>
-            </div>
-            <div class="mini-card">
-              <h3>📊 Data Analytics</h3>
-              <p>Excel, Power BI, Python Pandas and data visualization.</p>
-            </div>
-            <div class="mini-card">
-              <h3>🌐 Frontend Basics</h3>
+            <div class="mini-card skill-tile">
+              <div class="tile-head"><span class="icon-badge">🌐</span><h3>Frontend</h3></div>
               <p>HTML, CSS, JavaScript and React fundamentals.</p>
             </div>
-            <div class="mini-card">
-              <h3>☕ Java &amp; Core CS</h3>
+            <div class="mini-card skill-tile">
+              <div class="tile-head"><span class="icon-badge">☕</span><h3>Java &amp; Core</h3></div>
               <p>Core Java, OOP, analytical problem-solving and data accuracy.</p>
+            </div>
+            <div class="mini-card skill-tile">
+              <div class="tile-head"><span class="icon-badge">🐍</span><h3>Python Basics</h3></div>
+              <p>Variables, functions, lists, dictionaries, OOP and libraries.</p>
+            </div>
+            <div class="mini-card skill-tile">
+              <div class="tile-head"><span class="icon-badge">🤖</span><h3>AI &amp; ML</h3></div>
+              <p>AI fundamentals, prompt engineering, API integration and basic ML.</p>
+            </div>
+            <div class="mini-card skill-tile">
+              <div class="tile-head"><span class="icon-badge">📊</span><h3>Data Analytics</h3></div>
+              <p>Excel, Power BI, Python Pandas and data visualization.</p>
             </div>
           </div>
         </section>
@@ -91,24 +105,31 @@
         <!-- Projects -->
         <section class="card glass">
           <div class="card-title">
-            <span class="tag">Featured Work</span>
+            <span class="tag">Portfolio</span>
             <h2>Projects</h2>
           </div>
           <div class="projects-row">
             <div class="mini-card project-card">
-              <span class="project-pill">CRM • Web App</span>
-              <h3>Project 1: Real Estate CRM</h3>
+              <span class="project-pill pill-done">Final Year Project • Deep Learning</span>
+              <h3>Combustion Detection System</h3>
+              <ul class="check-list">
+                <li>Developed in final year for automated fire detection &amp; early safety alerts</li>
+                <li>Energy-efficient SqueezeNet-inspired CNN for detection &amp; localization</li>
+              </ul>
+            </div>
+            <div class="mini-card project-card">
+              <span class="project-pill pill-future">Future Development • CRM Web App</span>
+              <h3>Real Estate CRM</h3>
               <ul class="check-list">
                 <li>Customer and owner management</li>
                 <li>Property listing and search</li>
-                <li>Lead management</li>
-                <li>Follow-up reminders</li>
+                <li>Lead management &amp; follow-up reminders</li>
                 <li>Admin dashboard</li>
               </ul>
             </div>
             <div class="mini-card project-card">
-              <span class="project-pill">AI • Prompt Engineering • API</span>
-              <h3>Project 2: AI Real Estate Assistant</h3>
+              <span class="project-pill pill-future">Future Development • AI &amp; API</span>
+              <h3>AI Real Estate Assistant</h3>
               <ul class="check-list">
                 <li>AI property recommendations</li>
                 <li>Customer query chatbot</li>
@@ -118,8 +139,51 @@
             </div>
           </div>
         </section>
+
+        <!-- Publication & Achievements -->
+        <div class="bottom-row">
+          <section class="card glass">
+            <div class="card-title">
+              <span class="tag">Research</span>
+              <h2>Publication</h2>
+            </div>
+            <p class="pub-text">
+              <strong>Combustion Detection System Using Deep Learning</strong> —
+              International Journal of Research in Management &amp; Computer Applications,
+              ISSN 2319-7471, Vol. 13, Issue 4, April 2024. Presented at ICRETEM-2024,
+              organised by GSMCOE, Pune (22–23 April 2024).
+            </p>
+          </section>
+
+          <section class="card glass">
+            <div class="card-title">
+              <span class="tag">Recognition</span>
+              <h2>Achievements &amp; Activities</h2>
+            </div>
+            <ul class="check-list">
+              <li>Published a research paper and presented it at ICRETEM-2024.</li>
+              <li>Volunteer, TechnoBash, Genba Sopanrao Moze College of Engineering.</li>
+            </ul>
+          </section>
+        </div>
       </div>
     </main>
+
+    <!-- Compact 1-Page Footer -->
+    <footer class="footer glass">
+      <span>© 2026 <strong>Mangesh Waghmare</strong> • B.E. Computer Engineering (Pune)</span>
+      <div class="social-links">
+        <a href="https://github.com/mangeshsw2022" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
+        <a href="https://www.linkedin.com/in/mangesh-waghmare-19078a262/" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+        <a href="https://pathfinder.w3schools.com/" target="_blank" rel="noopener noreferrer" class="social-pill">W3Schools</a>
+        <a href="https://leetcode.com/u/m_swaghmare/" target="_blank" rel="noopener noreferrer" class="social-pill">LeetCode</a>
+      </div>
+      <div class="footer-links">
+        <a href="tel:+919579242218">+91 9579242218</a>
+        <span>•</span>
+        <a href="mailto:mangeshsw002@gmail.com">mangeshsw002@gmail.com</a>
+      </div>
+    </footer>
   </div>
 
   <script src="app.js"></script>
